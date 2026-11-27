@@ -262,7 +262,7 @@ Written honestly, because the interesting part of a system is usually where it's
 
 Built as a final-year diploma project at **Astana IT University by a team of four**. All authors are credited in the thesis document accompanying the project.
 
-**My contribution — Bakdaulet Rzakul:** system architecture and the Go backend. Specifically: the clean-architecture layering and bounded-context decomposition; the trust engine and its Neo4j graph model, including peer weighting, Bayesian smoothing and Louvain-based Sybil detection; the PostGIS matching query and its filter composition; the PostgreSQL data model and all 33 migrations; the WebSocket and Redis pub/sub real-time layer; and the authentication and encryption design (Argon2id, AES-256-GCM, refresh-token rotation).
+**My contribution:** system architecture and the Go backend. Specifically: the clean-architecture layering and bounded-context decomposition; the trust engine and its Neo4j graph model, including peer weighting, Bayesian smoothing and Louvain-based Sybil detection; the PostGIS matching query and its filter composition; the PostgreSQL data model and all 33 migrations; the WebSocket and Redis pub/sub real-time layer; and the authentication and encryption design (Argon2id, AES-256-GCM, refresh-token rotation).
 
 The codebase was developed with AI-assisted tooling — [`CLAUDE.md`](CLAUDE.md) in the repository root is the working context file for it. Architecture, data modelling, and the trust algorithm design are my own; the tooling accelerated implementation against decisions already made.
 
